@@ -1,5 +1,7 @@
 # SHRED A BILLION - Мод-меню, сохранение и таблица .CT
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/shred-a-billion/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)**
+
 10 000 000 $ со старта, золотые слитки, очки навыков, все инструменты, магнит купюр и ускорение работы + таблица `.CT` (`v1.0`, версия `1.0.23`, Windows и Steam Deck).
 
 ## Скачать
