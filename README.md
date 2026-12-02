@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/shred-a-billion/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
+
+# SHRED A BILLION - Mod Menu & Cheat Engine Table (.CT)
+
+In-game mod menu, .CT table, and $10,000,000 starter save: gold bars, skill points, all tools unlocked, bill magnet, flight, and game speed.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Cash, gold bars, player levels, skill points, and 95% upgrade discount
+- All tools unlocked from start, bill magnet, infinite boosters, and game speed
+- Flight mode, noclip through walls, and automatic settings persistence
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [0/67](https://www.virustotal.com/gui/file/2c02de08c8a34283b02619d239aafa9c7bef6ab15f061d4b5c22712e332d1906) (`ShredABillion-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/shred-a-billion/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # SHRED A BILLION - Мод-меню, сохранение и таблица .CT
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/shred-a-billion/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)**
