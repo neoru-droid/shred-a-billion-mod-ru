@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows copy `winhttp.dll` into the game folder next to `ShredABillion.exe` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [0/67](https://www.virustotal.com/gui/file/2c02de08c8a34283b02619d239aafa9c7bef6ab15f061d4b5c22712e332d1906) (`ShredABillion-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/66](https://www.virustotal.com/gui/file/f8b2f76759fc46d86e86c3ae46f0e7682ac02f0ab19cc408b36630c8bcaac06c) (`ShredABillion-Trainer-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/shred-a-billion/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -39,14 +39,14 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/2c02de08c8a34283b02619d23
 10 000 000 $ со старта, золотые слитки, очки навыков, все инструменты, магнит купюр и ускорение работы + таблица `.CT` (`v1.0`, версия `1.0.23`, Windows и Steam Deck).
 
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases/download/v1.0.0/ShredABillion-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases)
+- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases/download/v1.0.0/ShredABillion-Trainer-RU-v1.1.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)**
 - **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше (`120 ₽/мес на все релизы или разовый пост 150 ₽`), своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ![SHRED A BILLION - Мод-меню](cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `ShredABillion-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте архив и запустите `winhttp.dll (копирование в папку игры, 0 .exe)` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** распакуйте архив, выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam: `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
 3. **В игре:** `F1` / `F2` или `L3 + R3` открывает окно, `Alt+1..8` запускают быстрые команды. Удаление - через тот же установщик.
 
