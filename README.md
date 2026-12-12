@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/shred-a-billion/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/shred-a-billion/)
 
 # SHRED A BILLION - Mod Menu & Cheat Engine Table (.CT)
 
 In-game mod menu, .CT table, and $10,000,000 starter save: gold bars, skill points, all tools unlocked, bill magnet, flight, and game speed.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/shred-a-billion/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/shred-a-billion/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
 
@@ -26,9 +26,9 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/f8b2f76759fc46d86e86c3ae4
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/shred-a-billion/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/shred-a-billion/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/f8b2f76759fc46d86e86c3ae4
 
 10 000 000 $ со старта, золотые слитки, очки навыков, все инструменты, магнит купюр и ускорение работы + таблица `.CT` (`v1.0`, версия `1.0.23`, Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/shred-a-billion/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/shred-a-billion/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/shred-a-billion/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/shred-a-billion/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/shred-a-billion-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -68,4 +68,4 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/f8b2f76759fc46d86e86c3ae4
 
 Нашли баг после патча - пишите в [Issues](https://github.com/neoru-droid/shred-a-billion-mod-ru/issues).
 
-[Сайт каталога](https://neoru-droid.github.io/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
+[Сайт каталога](https://neoru-droid.com/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
